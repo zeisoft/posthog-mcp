@@ -53,7 +53,7 @@ It is under your own account menu rather than the project's settings. A personal
 
 **4. Create a key with read scopes**
 
-Choose the scopes rather than granting everything. Reading needs Projects, Insights, Queries and Events, which PostHog lists as `project:read`, `insight:read`, `query:read` and `event:read`. Leave the write scopes off unless you intend to let your assistant propose changes.
+Choose the scopes rather than granting everything. Reading needs Projects, Insights, Queries and Events, which PostHog lists as `project:read`, `insight:read`, `query:read` and `event:read`. Leave the write scopes off unless you intend to let your assistant make changes.
 
 > If a scope turns out to be missing, PostHog answers 403 and names the one it wanted, so this is correctable rather than a guess you are stuck with.
 
@@ -188,22 +188,22 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards — A personal API key reaches the projects the person who made it can open, so a project nobody shared is invisible rather than empty; Event data is queried, not exported: a question spanning months of raw events is a query PostHog may refuse on time rather than a download that eventually finishes. | Yes — every change waits for your approval |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards — A personal API key reaches the projects the person who made it can open, so a project nobody shared is invisible rather than empty; Event data is queried, not exported: a question spanning months of raw events is a query PostHog may refuse on time rather than a download that eventually finishes. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-Anything that would change something comes back as a proposal you approve. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
+Your AI assistant asks you before anything that would change something. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -245,7 +245,7 @@ Anything that would change something comes back as a proposal you approve. Nothi
 
 ## What HeyMetra reads from PostHog
 
-Connect with a personal API key and one answer: is this PostHog Cloud, or PostHog on a machine you run? Cloud needs nothing else, because HeyMetra works out your region from the key. Your own installation needs its address, and it has to be reachable on the public internet. A key reaches every project in your organisation, so a portfolio is one connection per project and each is named here; that name is what you call it when you ask. Then ask your assistant about your saved insights and their results, your events, and questions nobody has saved an insight for. The answers are PostHog's own rather than figures HeyMetra has checked, and say so. Nothing is changed unless you connected it to allow that, and then only through a card you approve.
+Connect with a personal API key and one answer: is this PostHog Cloud, or PostHog on a machine you run? Cloud needs nothing else, because HeyMetra works out your region from the key. Your own installation needs its address, and it has to be reachable on the public internet. A key reaches every project in your organisation, so a portfolio is one connection per project and each is named here; that name is what you call it when you ask. Then ask your assistant about your saved insights and their results, your events, and questions nobody has saved an insight for. The answers are PostHog's own rather than figures HeyMetra has checked, and say so. Nothing is changed unless you connected it to allow that, and then your assistant asks you before each change.
 
 <details>
 <summary>About PostHog</summary>
@@ -261,7 +261,7 @@ The reason to read PostHog through HeyMetra rather than through a server that on
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · **PostHog**
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
