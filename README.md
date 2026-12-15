@@ -90,11 +90,11 @@ npx add-mcp https://mcp.heymetra.com/mcp
 ### Or by hand
 
 <details>
-<summary><b>Claude</b> — Settings → Customize → Connectors → Add custom connector</summary>
+<summary><b>Claude</b> — Customize → Connectors, or Plugins</summary>
 
-Paste the address above into Settings → Customize → Connectors → Add custom connector.
+Paste the address above into Customize → Connectors, or Plugins.
 
-_On Team and Enterprise plans, an owner adds the connector for the whole organization under Organization settings → Connectors, and each member then connects to it._
+_On Team and Enterprise plans, an owner adds HeyMetra for the whole organization under Organization settings → Connectors, and each member then connects with their own account._
 
 Full walkthrough: [heymetra.com/mcp/claude/](https://heymetra.com/mcp/claude/)
 </details>
@@ -136,7 +136,7 @@ Full walkthrough: [heymetra.com/mcp/perplexity/](https://heymetra.com/mcp/perple
 claude mcp add --transport http heymetra https://mcp.heymetra.com/mcp
 ```
 
-_You can also add the server to a .mcp.json file at the project root. Run /mcp in a session to sign in and to check that it connected._
+_If you connected HeyMetra in Claude and Claude Code is signed in with the same Claude account, it is already there, shown as claude.ai HeyMetra under /mcp. Otherwise run the command, then /mcp in a session to sign in._
 
 Full walkthrough: [heymetra.com/mcp/claude-code/](https://heymetra.com/mcp/claude-code/)
 </details>
